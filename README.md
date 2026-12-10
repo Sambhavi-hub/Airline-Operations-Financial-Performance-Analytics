@@ -101,6 +101,22 @@ Long-term financial and operational comparisons across five historical periods.
 
 The report includes interactive dropdown slicers for year, airline, and historical period.
 
+
+### Dashboard Preview
+
+**Page 1 – Airline Operations & Financial Performance Analytics**
+
+![Page 1 Dashboard](reports/dashboard_page1.png)
+
+**Page 2 – Airline Performance Analysis**
+
+![Page 2 Dashboard](reports/dashboard_page2.png)
+
+**Page 3 – Historical & Trend Analysis**
+
+![Page 3 Dashboard](reports/dashboard_page3.png)
+
+
 ## 6. Data Quality and Reliability
 
 The prepared dataset contains 384 records:
