@@ -1,0 +1,64 @@
+Year,Airline,Revenue,Expenses,Passengers,Profit,Profit_Margin_Percent,Revenue_Per_Passenger,Expenses_Per_Passenger,Financial_Data_Status,Passenger_Data_Status,Financial_Analysis_Status
+1995,Allegiant,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+1995,Virgin America,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+1995,jetBlue,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+1996,Allegiant,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+1996,Virgin America,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+1996,jetBlue,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+1997,Allegiant,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+1997,Virgin America,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+1997,jetBlue,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+1998,Allegiant,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+1998,Virgin America,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+1998,jetBlue,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+1999,Allegiant,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+1999,Virgin America,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+1999,jetBlue,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2000,Virgin America,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2001,Virgin America,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2002,Virgin America,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2003,Virgin America,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2004,Virgin America,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2005,Virgin America,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2006,America West,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2006,Virgin America,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2007,America West,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2008,America West,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2009,America West,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2010,America West,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2010,Northwest,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2011,America West,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2011,Northwest,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2012,AirTran,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2012,America West,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2012,Continental,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2012,Northwest,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2013,AirTran,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2013,America West,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2013,Continental,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2013,Northwest,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2014,AirTran,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2014,America West,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2014,Continental,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2014,Northwest,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2015,AirTran,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2015,America West,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2015,Continental,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2015,Northwest,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2015,US Airways,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2016,AirTran,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2016,America West,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2016,Continental,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2016,Northwest,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2016,US Airways,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2017,AirTran,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2017,America West,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2017,Continental,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2017,Northwest,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2017,US Airways,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2018,AirTran,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2018,America West,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2018,Continental,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2018,Northwest,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2018,US Airways,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review
+2018,Virgin America,0.0,0.0,0,0.0,MISSING,,,Zero Financial Values,Zero Passengers,Review

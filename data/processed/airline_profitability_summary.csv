@@ -1,0 +1,17 @@
+Airline,Profitable_Years,Loss_Making_Years,Financial_Years,Profitability_Percentage
+Southwest,24,0,24,100.0
+Allegiant,15,0,15,100.0
+jetBlue,18,1,19,94.73684210526315
+Hawaiian,19,5,24,79.16666666666666
+Delta,18,6,24,75.0
+Spirit,18,6,24,75.0
+United,18,6,24,75.0
+AirTran,11,4,15,73.33333333333333
+Alaska,16,8,24,66.66666666666666
+US Airways,13,7,20,65.0
+Continental,11,6,17,64.70588235294117
+American,15,9,24,62.5
+America West,6,5,11,54.54545454545454
+Frontier,13,11,24,54.166666666666664
+Northwest,8,7,15,53.333333333333336
+Virgin America,5,6,11,45.45454545454545
